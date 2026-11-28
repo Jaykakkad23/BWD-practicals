@@ -1,0 +1,91 @@
+.sub_button
+{
+background-color: red;
+color: antiquewhite;
+border: none;
+border-radius: 2px;
+height: 33px;
+width: 100px;
+cursor: pointer;
+transition: opacity 0.20s;
+}
+
+.sub_button:hover
+{
+    opacity: 0.8;
+}
+
+.sub_button:active
+{
+    opacity: 0.5;
+}
+/* ------------------------------------------- */
+
+.join_button
+{
+background-color: rgb(255, 255, 255);
+color: rgb(40, 111, 159);
+border-color: rgb(40, 111, 159);
+border-style: solid;
+border-width: 1px;
+height: 33px;
+width: 56px;
+border-radius: 4px;
+cursor: pointer;
+transition: backgroun-color 0.20s, 
+color 0.20s;
+}
+
+.join_button:hover
+{
+    background-color: rgb(40, 111, 159);
+    color: white;
+}
+
+.join_button:active
+{
+    opacity: 0.7;
+}
+
+
+/* -------------------------------------------- */
+.tweet_button
+{
+    background-color: rgb(78, 154, 241);
+    color: white;
+    border: none;
+    height: 30px;
+    width: 64px;
+    border-radius: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: box-shadow 0.15s;
+}
+
+.tweet_button:hover
+{
+     box-shadow: 5px 4px 6px rgba(0 , 0, 0, 0.3);
+}
+
+/* -------------------------------------------- */
+
+.atc_button
+{
+    background-color: rgb(256, 216, 20);
+    color: black;
+    width: 200px;
+    border: none;
+    height: 33px;
+    border-radius: 15px;
+    cursor: pointer;
+
+}
+
+.atc_button:hover
+{
+    background-color: rgb(256, 232, 26);
+}
+.atc_button:active
+{
+    background-color: rgb(256, 238, 23);
+}
