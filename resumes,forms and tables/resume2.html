@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jay Kakkad - Resume</title>
+    
+    <style>
+        /* 1. Basic CSS Reset to ensure spacing is consistent across all browsers */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* 2. Global Styles */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5; /* Light grey background */
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* 3. The Centering Container */
+        .resume-container {
+            max-width: 800px;
+            margin: 50px auto; /* The 'auto' left and right margins center the box */
+            background-color: #ffffff; /* White paper background */
+            padding: 50px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Soft shadow for 3D effect */
+            border-radius: 8px; /* Slightly rounded corners */
+        }
+
+        /* 4. Header & Flexbox */
+        .header {
+            display: flex;
+            align-items: center; /* Vertically centers the text with the image */
+            gap: 40px;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #eaeaea; /* A nice dividing line */
+            padding-bottom: 30px;
+        }
+
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* Makes the image circular */
+            object-fit: cover;
+            border: 3px solid #eee; /* Optional border around image */
+        }
+
+        /* 5. Typography */
+        h1.name {
+            font-size: 36px;
+            margin-bottom: 5px;
+            color: #000;
+        }
+
+        .role {
+            font-size: 20px;
+            font-weight: bold;
+            color: #555;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .contact-info {
+            list-style: none; /* Removes default bullet dots */
+            font-size: 14px;
+            color: #444;
+        }
+
+        .contact-info li {
+            margin-bottom: 5px;
+        }
+
+        h2.section-title {
+            font-size: 22px;
+            color: #000;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* 6. Main Sections Layout */
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section p {
+            text-align: justify;
+        }
+
+        /* 7. Lists (Skills and Projects) */
+        .custom-list {
+            list-style-type: none; /* Hides default dots so your emojis show nicely */
+        }
+
+        .custom-list li {
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- This wrapper is what centers everything on the screen -->
+    <div class="resume-container">
+        
+        <header class="header">
+            <!-- Ensure your image path is correct here -->
+            <img class="profile-pic" src="demo project/images/blank-profile-picture-973460_960_720.png" alt="Jay Kakkad">
+            
+            <div class="header-details">
+                <h1 class="name">Jay Kakkad</h1>
+                <span class="role">Software Developer</span>
+                
+                <ul class="contact-info">
+                    <li>&#127968; 1002, Blah Blah Society, Rajkot, Gujarat, India</li>
+                    <li>&#128222; 0000000000</li>
+                    <li>&#128231; jaykakkad970@gmail.com</li>
+                </ul>
+            </div>
+        </header>
+
+        <section class="section">
+            <h2 class="section-title">Profile</h2>
+            <p>Driven First-Year Bachelor of Computer Applications (BCA) student with a strong technical foundation in web development, basic programming, and core networking principles. Holds industry certifications in HTML, CSS, and JavaScript from Infosys Springboard. Demonstrates a fast learning curve, disciplined problem-solving, and a keen interest in building functional web applications and understanding network systems.</p>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Skills</h2>
+            <ul class="custom-list">
+                <li>&#128309; <strong>Web Technologies:</strong> HTML5, CSS3, JavaScript (ES6 Basics)</li>
+                <li>&#128309; <strong>Programming Languages:</strong> Python (Basic syntax, data structures, simple logic), JavaScript</li>
+                <li>&#128309; <strong>Core Computer Science:</strong> Computer Fundamentals, Networking Basics (IP addressing, OSI model, protocols)</li>
+                <li>&#128309; <strong>Tools & IDEs:</strong> VS Code, Git/GitHub (Basic), Web Browsers & DevTools</li>
+            </ul>
+        </section>
+       
+        <section class="section">
+            <h2 class="section-title">Projects</h2>
+            <ul class="custom-list">
+                <li>&#128309; <strong>Interactive Portfolio Webpage:</strong> Designed and built a responsive personal landing page using HTML5 and CSS3 to showcase academic milestones and certifications.</li>
+                <li>&#128309; <strong>Dynamic Web Applications:</strong> Developed small-scale interactive projects using vanilla JavaScript (e.g., a dynamic task list / simple calculator) to practice DOM manipulation and event handling.</li>
+                <li>&#128309; <strong>Basic Scripting in Python:</strong> Wrote simple automation scripts and logic-based programs in Python to solve foundational programming algorithms and handle basic file inputs.</li>
+            </ul>
+        </section>
+
+    </div>
+
+</body>
+</html>

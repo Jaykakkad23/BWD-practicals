@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>table structure</title>
+    <style>
+        table {
+            margin: 50px;
+            width: 520px;
+        
+            font-size: 16px;
+        }
+        td {
+            border: 3px solid blue;
+            text-align: center;
+            padding: 8px;
+            margin: 0px;
+        }
+        .in {
+            background-color: #639132;
+            color: black;
+        }
+        .entry {
+            background-color: white;
+            color: black;
+        }
+        .exit {
+            background-color: white;
+            color: black;
+        }
+        .parking {
+            background-color: black;
+            color: white;
+        }
+        .gym {
+            background-color: #aa603b;
+            color: white;
+            vertical-align: top;
+            width: 90px;
+        }
+        .yroom {
+            background-color: yellow;
+            color: black;
+            width: 90px;
+        }
+        .home {
+            background-color: #dfb81e;
+            color: black;
+            width: 160px;
+        }
+        .balcony {
+            background-color: #ccffff;
+            color: black;
+            height: 55px;
+        }
+        .drawing {
+            background-color: #1dc21d;
+            color: black;
+            height: 45px;
+        }
+        .grey-room {
+            background-color: #aaa8a8;
+            color: white;
+        }
+        .gold-room {
+            background-color: #c4a23c;
+            color: white;
+            width: 90px;
+        }
+        .bedroom {
+            background-color: #63c3db;
+            color: black;
+        }
+        .play {
+            background-color: #545497;
+            color: white;
+        }
+        .store {
+            background-color: #cccccc;
+            color: black;
+        }
+        .proom {
+            background-color: #e732ab;
+            color: white;
+        }
+        .out {
+            background-color: red;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <table>
+        
+        <tr>
+            <td colspan="2" class="in">In </td>
+            <td class="entry">Entry</td>
+            <td colspan="2" class="parking">Parking</td>
+        </tr>
+
+        
+        <tr>
+            <td rowspan="2" class="gym">Gym</td>
+            <td class="yroom">Library<br>Room</td>
+            <td rowspan="5" class="home">Home</td>
+            <td colspan="2" class="balcony">Balcony</td>
+        </tr>
+
+        
+        <tr>
+            <td class="yellow-room">Computer<br>Room</td>
+            <td colspan="2" class="drawing">Drawing Room</td>
+        </tr>
+
+        
+        <tr>
+            <td class="grey-room">Music<br>Room</td>
+            <td class="grey-room">Dance<br>Floor</td>
+            <td class="gold-room">Dining<br>Area</td>
+            <td class="gold-room">Kitchen</td>
+        </tr>
+
+        
+        <tr>
+            <td colspan="2" rowspan="2" class="bedroom">Bedroom</td>
+            <td colspan="2" class="play">Play Room</td>
+        </tr>
+
+        
+        <tr>
+            <td colspan="2" class="store">Store Room</td>
+        </tr>
+
+        <tr>
+            <td class="proom">Master<br>Bedroom</td>
+            <td class="proom">Wash<br>Area</td>
+            <td class="exit">Exit</td>
+            <td colspan="2" class="out">Out</td>
+        </tr>
+    </table>
+
+</body>
+</html>
